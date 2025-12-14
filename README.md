@@ -48,3 +48,5 @@ Edit config.py to customize the dashboard:
 - CHART_REFRESH_SEC — Chart refresh frequency.
 - METRICS_REFRESH_SEC — Metrics update interval.
 
+## Video
+you can download file example.mp4 to watch or you open this link https://drive.google.com/drive/folders/1NjO3d2hTdW4TPSYPfzZiaDrfgWYryokX?usp=sharing
